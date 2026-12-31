@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Antariksh
 
 Explore the Solar System, stars and galaxies in 3D.
@@ -52,3 +53,6 @@ The object panels include image credits and source links.
 The animations illustrate the concepts using adjusted sizes, distances
 and speeds. The atlas includes selected moons and stars.
 Three.js is distributed with its original MIT license in LICENSE-three.txt.
+=======
+# Antariksha
+>>>>>>> 8a3b3196719517a453942da8e156fa33ba60f905
